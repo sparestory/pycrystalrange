@@ -6,10 +6,8 @@ extern "C" void noble_delta();
 
 int main() {
     subtle_cove::count_sign_changes();
-    subtle_cove::parse_decimal_string_to_int();
     subtle_cove::minimum_in_rotated_sorted();
     subtle_cove::compare_angles_by_cross();
-    subtle_cove::valid_palindrome_one_removal();
     subtle_cove::deposit_bits_into_mask();
     prime_grove();
     noble_delta();

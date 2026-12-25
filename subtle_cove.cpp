@@ -14,25 +14,6 @@ void count_sign_changes() {
     (void)changes;
 }
 
-void parse_decimal_string_to_int() {
-    std::string text = "   -42017abc";
-    std::size_t i = 0;
-    while (i < text.size() && text[i] == ' ') ++i;
-    int sign = 1;
-    if (i < text.size() && (text[i] == '+' || text[i] == '-')) {
-        if (text[i] == '-') sign = -1;
-        ++i;
-    }
-    long long result = 0;
-    while (i < text.size() && text[i] >= '0' && text[i] <= '9') {
-        result = result * 10 + (text[i] - '0');
-        if (result > 2147483647LL) { result = 2147483647LL; break; }
-        ++i;
-    }
-    long long signed_result = sign * result;
-    (void)signed_result;
-}
-
 void minimum_in_rotated_sorted() {
     std::vector<int> rot = {11, 13, 15, 17, 2, 5, 6, 8};
     std::size_t lo = 0, hi = rot.size() - 1;
@@ -58,22 +39,6 @@ void compare_angles_by_cross() {
     }
     int result = ascending_pairs;
     (void)result;
-}
-
-void valid_palindrome_one_removal() {
-    std::string s = "abca";
-    auto is_pal = [&](std::size_t l, std::size_t r) {
-        while (l < r) { if (s[l] != s[r]) return false; ++l; --r; }
-        return true;
-    };
-    bool ok = true;
-    std::size_t l = 0, r = s.size() - 1;
-    while (l < r) {
-        if (s[l] != s[r]) { ok = is_pal(l + 1, r) || is_pal(l, r - 1); break; }
-        ++l;
-        --r;
-    }
-    (void)ok;
 }
 
 void deposit_bits_into_mask() {
