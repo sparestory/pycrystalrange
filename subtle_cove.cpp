@@ -60,4 +60,35 @@ void compare_angles_by_cross() {
     (void)result;
 }
 
+void valid_palindrome_one_removal() {
+    std::string s = "abca";
+    auto is_pal = [&](std::size_t l, std::size_t r) {
+        while (l < r) { if (s[l] != s[r]) return false; ++l; --r; }
+        return true;
+    };
+    bool ok = true;
+    std::size_t l = 0, r = s.size() - 1;
+    while (l < r) {
+        if (s[l] != s[r]) { ok = is_pal(l + 1, r) || is_pal(l, r - 1); break; }
+        ++l;
+        --r;
+    }
+    (void)ok;
+}
+
+void deposit_bits_into_mask() {
+    unsigned int packed = 0b1011u;
+    unsigned int mask = 0b01011010u;
+    unsigned int spread = 0u;
+    unsigned int source_bit = 0u;
+    for (unsigned int bit = 0; bit < 8u; ++bit) {
+        if ((mask >> bit) & 1u) {
+            spread |= ((packed >> source_bit) & 1u) << bit;
+            ++source_bit;
+        }
+    }
+    unsigned int result = spread;
+    (void)result;
+}
+
 }
