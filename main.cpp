@@ -11,6 +11,8 @@ int main() {
     subtle_cove::deposit_bits_into_mask();
     subtle_cove::parse_decimal_string_to_int();
     subtle_cove::valid_palindrome_one_removal();
+    subtle_cove::ceil_divide_positive();
+    subtle_cove::verify_isogram_word();
     prime_grove();
     noble_delta();
     return cedar_canyon();

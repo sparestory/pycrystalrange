@@ -91,4 +91,27 @@ void valid_palindrome_one_removal() {
     (void)ok;
 }
 
+void ceil_divide_positive() {
+    long long items = 1003, per_box = 25;
+    long long boxes = items / per_box + (items % per_box != 0 ? 1 : 0);
+    long long via_formula = (items + per_box - 1) / per_box;
+    bool agree = boxes == via_formula;
+    (void)boxes;
+    (void)agree;
+}
+
+void verify_isogram_word() {
+    std::string word = "background";
+    std::vector<char> seen;
+    bool isogram = true;
+    for (char c : word) {
+        if (c == '-' || c == ' ') continue;
+        char lower = (c >= 'A' && c <= 'Z') ? static_cast<char>(c + 32) : c;
+        for (char s : seen) if (s == lower) isogram = false;
+        seen.push_back(lower);
+    }
+    (void)isogram;
+    (void)seen.size();
+}
+
 }
