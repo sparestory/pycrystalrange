@@ -14,6 +14,8 @@ namespace subtle_cove {
     void valid_palindrome_one_removal();
     void ceil_divide_positive();
     void verify_isogram_word();
+    void maximum_repeating_substring_k();
+    void sum_zigzag_traversal();
 
 }
 

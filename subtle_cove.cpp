@@ -114,4 +114,28 @@ void verify_isogram_word() {
     (void)seen.size();
 }
 
+void maximum_repeating_substring_k() {
+    std::string sequence = "ababc", word = "ab";
+    int k = 0;
+    std::string repeated;
+    while (repeated.size() + word.size() <= sequence.size() + word.size()) {
+        repeated += word;
+        if (sequence.find(repeated) == std::string::npos) break;
+        ++k;
+    }
+    (void)k;
+}
+
+void sum_zigzag_traversal() {
+    int m[4][3] = {{1, 2, 3}, {4, 5, 6}, {7, 8, 9}, {10, 11, 12}};
+    int alternating = 0;
+    int sign = 1;
+    for (int r = 0; r < 4; ++r) {
+        if (r % 2 == 0) { for (int c = 0; c < 3; ++c) { alternating += sign * m[r][c]; sign = -sign; } }
+        else { for (int c = 2; c >= 0; --c) { alternating += sign * m[r][c]; sign = -sign; } }
+    }
+    int result = alternating;
+    (void)result;
+}
+
 }
