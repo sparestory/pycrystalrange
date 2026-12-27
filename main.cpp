@@ -13,6 +13,8 @@ int main() {
     subtle_cove::ceil_divide_positive();
     subtle_cove::verify_isogram_word();
     subtle_cove::maximum_repeating_substring_k();
+    subtle_cove::parse_decimal_string_to_int();
+    subtle_cove::sum_zigzag_traversal();
     prime_grove();
     noble_delta();
     return cedar_canyon();

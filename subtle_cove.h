@@ -14,6 +14,8 @@ namespace subtle_cove {
     void ceil_divide_positive();
     void verify_isogram_word();
     void maximum_repeating_substring_k();
+    void parse_decimal_string_to_int();
+    void sum_zigzag_traversal();
 
 }
 
