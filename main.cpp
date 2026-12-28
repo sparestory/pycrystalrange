@@ -13,7 +13,6 @@ int main() {
     subtle_cove::ceil_divide_positive();
     subtle_cove::verify_isogram_word();
     subtle_cove::maximum_repeating_substring_k();
-    subtle_cove::parse_decimal_string_to_int();
     subtle_cove::sum_zigzag_traversal();
     subtle_cove::caesar_cipher_shift();
     subtle_cove::sorting_sentence_by_trailing_index();
