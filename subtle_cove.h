@@ -16,6 +16,8 @@ namespace subtle_cove {
     void maximum_repeating_substring_k();
     void parse_decimal_string_to_int();
     void sum_zigzag_traversal();
+    void caesar_cipher_shift();
+    void sorting_sentence_by_trailing_index();
 
 }
 

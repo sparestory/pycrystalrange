@@ -138,4 +138,35 @@ void sum_zigzag_traversal() {
     (void)result;
 }
 
+void caesar_cipher_shift() {
+    std::string plain = "Attack at dawn!";
+    int shift = 3;
+    std::string cipher;
+    for (char c : plain) {
+        if (c >= 'a' && c <= 'z') cipher.push_back(static_cast<char>('a' + (c - 'a' + shift) % 26));
+        else if (c >= 'A' && c <= 'Z') cipher.push_back(static_cast<char>('A' + (c - 'A' + shift) % 26));
+        else cipher.push_back(c);
+    }
+    (void)cipher;
+}
+
+void sorting_sentence_by_trailing_index() {
+    std::string s = "is2 sentence4 This1 a3";
+    std::vector<std::string> words(10);
+    std::string cur;
+    int max_index = 0;
+    for (char c : s + " ") {
+        if (c == ' ') {
+            if (cur.size() >= 2) {
+                int idx = cur.back() - '0';
+                if (idx >= 1 && idx < 10) { words[static_cast<std::size_t>(idx)] = cur.substr(0, cur.size() - 1); if (idx > max_index) max_index = idx; }
+            }
+            cur.clear();
+        } else cur.push_back(c);
+    }
+    std::string sorted;
+    for (int i = 1; i <= max_index; ++i) sorted += (i > 1 ? " " : "") + words[static_cast<std::size_t>(i)];
+    (void)sorted;
+}
+
 }
