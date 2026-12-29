@@ -11,9 +11,7 @@ namespace subtle_cove {
     void compare_angles_by_cross();
     void deposit_bits_into_mask();
     void ceil_divide_positive();
-    void verify_isogram_word();
     void maximum_repeating_substring_k();
-    void caesar_cipher_shift();
     void sorting_sentence_by_trailing_index();
 
 }

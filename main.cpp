@@ -10,9 +10,7 @@ int main() {
     subtle_cove::compare_angles_by_cross();
     subtle_cove::deposit_bits_into_mask();
     subtle_cove::ceil_divide_positive();
-    subtle_cove::verify_isogram_word();
     subtle_cove::maximum_repeating_substring_k();
-    subtle_cove::caesar_cipher_shift();
     subtle_cove::sorting_sentence_by_trailing_index();
     prime_grove();
     noble_delta();

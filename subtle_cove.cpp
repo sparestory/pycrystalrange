@@ -65,20 +65,6 @@ void ceil_divide_positive() {
     (void)agree;
 }
 
-void verify_isogram_word() {
-    std::string word = "background";
-    std::vector<char> seen;
-    bool isogram = true;
-    for (char c : word) {
-        if (c == '-' || c == ' ') continue;
-        char lower = (c >= 'A' && c <= 'Z') ? static_cast<char>(c + 32) : c;
-        for (char s : seen) if (s == lower) isogram = false;
-        seen.push_back(lower);
-    }
-    (void)isogram;
-    (void)seen.size();
-}
-
 void maximum_repeating_substring_k() {
     std::string sequence = "ababc", word = "ab";
     int k = 0;
@@ -89,18 +75,6 @@ void maximum_repeating_substring_k() {
         ++k;
     }
     (void)k;
-}
-
-void caesar_cipher_shift() {
-    std::string plain = "Attack at dawn!";
-    int shift = 3;
-    std::string cipher;
-    for (char c : plain) {
-        if (c >= 'a' && c <= 'z') cipher.push_back(static_cast<char>('a' + (c - 'a' + shift) % 26));
-        else if (c >= 'A' && c <= 'Z') cipher.push_back(static_cast<char>('A' + (c - 'A' + shift) % 26));
-        else cipher.push_back(c);
-    }
-    (void)cipher;
 }
 
 void sorting_sentence_by_trailing_index() {
