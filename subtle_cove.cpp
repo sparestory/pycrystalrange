@@ -56,22 +56,6 @@ void deposit_bits_into_mask() {
     (void)result;
 }
 
-void valid_palindrome_one_removal() {
-    std::string s = "abca";
-    auto is_pal = [&](std::size_t l, std::size_t r) {
-        while (l < r) { if (s[l] != s[r]) return false; ++l; --r; }
-        return true;
-    };
-    bool ok = true;
-    std::size_t l = 0, r = s.size() - 1;
-    while (l < r) {
-        if (s[l] != s[r]) { ok = is_pal(l + 1, r) || is_pal(l, r - 1); break; }
-        ++l;
-        --r;
-    }
-    (void)ok;
-}
-
 void ceil_divide_positive() {
     long long items = 1003, per_box = 25;
     long long boxes = items / per_box + (items % per_box != 0 ? 1 : 0);
@@ -105,18 +89,6 @@ void maximum_repeating_substring_k() {
         ++k;
     }
     (void)k;
-}
-
-void sum_zigzag_traversal() {
-    int m[4][3] = {{1, 2, 3}, {4, 5, 6}, {7, 8, 9}, {10, 11, 12}};
-    int alternating = 0;
-    int sign = 1;
-    for (int r = 0; r < 4; ++r) {
-        if (r % 2 == 0) { for (int c = 0; c < 3; ++c) { alternating += sign * m[r][c]; sign = -sign; } }
-        else { for (int c = 2; c >= 0; --c) { alternating += sign * m[r][c]; sign = -sign; } }
-    }
-    int result = alternating;
-    (void)result;
 }
 
 void caesar_cipher_shift() {
