@@ -12,6 +12,8 @@ int main() {
     subtle_cove::ceil_divide_positive();
     subtle_cove::maximum_repeating_substring_k();
     subtle_cove::sorting_sentence_by_trailing_index();
+    subtle_cove::parse_decimal_string_to_int();
+    subtle_cove::valid_palindrome_one_removal();
     prime_grove();
     noble_delta();
     return cedar_canyon();

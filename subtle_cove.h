@@ -13,6 +13,8 @@ namespace subtle_cove {
     void ceil_divide_positive();
     void maximum_repeating_substring_k();
     void sorting_sentence_by_trailing_index();
+    void parse_decimal_string_to_int();
+    void valid_palindrome_one_removal();
 
 }
 
